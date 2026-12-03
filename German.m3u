@@ -11,6 +11,8 @@ https://zdf-hls-15.akamaized.net/hls/live/2016498/de/veryhigh/master.m3u8
 https://wdr-live.ard-mcdn.de/wdr/live/hls/de/master.m3u8
 #EXTINF:-1 tvg-name="RTL" tvg-id="RTL.de tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/RTL.png",RTL
 https://dash4.antik.sk/live/test_rtl_ger_tizen/playlist.m3u8
+#EXTINF:-1 tvg-name="Prosieben" tvg-id="Prosieben.de tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/Prosieben.png",Prosieben
+https://dash4.antik.sk/live/test_pro_sieben_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="kabeleinsDoku.de@SD",kabel eins Doku
 https://s6.hopslan.com/dokuX/index.m3u8
 #EXTINF:-1 tvg-id="RTLSuper.de@SD",Super RTL
